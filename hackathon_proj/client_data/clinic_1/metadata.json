@@ -1,0 +1,24 @@
+{
+  "client_id": "clinic_1",
+  "timestamp": "2026-02-07T08:20:09.887142",
+  "num_samples": 65,
+  "num_features": 10,
+  "data_hash": "ea2fca38b8065745d3d32dcb2961669a2f537dcab6a75ffa62459d91802bf3ff",
+  "metadata": {
+    "name": "Downtown Clinic",
+    "type": "healthcare_provider",
+    "region": "region_3"
+  },
+  "statistics": {
+    "num_samples": 65,
+    "num_features": 10,
+    "feature_mean": 0.07637084870159282,
+    "feature_std": 1.2196508812543962,
+    "label_distribution": {
+      "mean": -1.164733945062972,
+      "std": 1.4703629015896797,
+      "min": -4.59537215807817,
+      "max": 2.4049744582894936
+    }
+  }
+}

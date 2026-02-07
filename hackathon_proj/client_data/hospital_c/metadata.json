@@ -1,0 +1,24 @@
+{
+  "client_id": "hospital_c",
+  "timestamp": "2026-02-07T08:20:09.884063",
+  "num_samples": 150,
+  "num_features": 10,
+  "data_hash": "1721adf3aff1fe125d9dfc4729ccd02167fedcac4cbe2214d04229fcd017fba4",
+  "metadata": {
+    "name": "University Hospital",
+    "type": "healthcare_provider",
+    "region": "region_3"
+  },
+  "statistics": {
+    "num_samples": 150,
+    "num_features": 10,
+    "feature_mean": -0.15664759163604128,
+    "feature_std": 1.1261565621854122,
+    "label_distribution": {
+      "mean": -0.28231662861746043,
+      "std": 1.3321415458976615,
+      "min": -4.327213727090031,
+      "max": 3.2699074092325944
+    }
+  }
+}

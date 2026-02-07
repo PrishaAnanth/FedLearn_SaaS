@@ -1,0 +1,76 @@
+{
+  "v1": {
+    "version": "v1",
+    "round_number": 1,
+    "participating_tenants": [
+      "hospital_a",
+      "hospital_b",
+      "hospital_c"
+    ],
+    "timestamp": "2026-02-07T03:01:54.287821",
+    "loss": 148.04073450739205,
+    "mae": 9.610884849142108,
+    "loss_before": 10.31168342995936,
+    "mae_before": 2.6071374962590634,
+    "loss_delta": 137.7290510774327,
+    "mae_delta": 7.003747352883044,
+    "loss_improvement_pct": -1335.6601956696757,
+    "mae_improvement_pct": -268.6374371483131
+  },
+  "v2": {
+    "version": "v2",
+    "round_number": 2,
+    "participating_tenants": [
+      "hospital_a",
+      "hospital_b",
+      "hospital_c"
+    ],
+    "timestamp": "2026-02-07T04:08:48.222122",
+    "loss": 562.6525318839988,
+    "mae": 18.769177472945213,
+    "loss_before": 10.31168342995936,
+    "mae_before": 2.6071374962590634,
+    "loss_delta": 552.3408484540395,
+    "mae_delta": 16.16203997668615,
+    "loss_improvement_pct": -5356.45660774728,
+    "mae_improvement_pct": -619.9151368071988
+  },
+  "v3": {
+    "version": "v3",
+    "round_number": 3,
+    "participating_tenants": [
+      "hospital_c",
+      "hospital_d",
+      "hospital_e"
+    ],
+    "timestamp": "2026-02-07T04:08:48.224123",
+    "loss": 1000.8429384859643,
+    "mae": 25.333663958378832,
+    "loss_before": 588.5537377098739,
+    "mae_before": 19.256806823578604,
+    "loss_delta": 412.2892007760904,
+    "mae_delta": 6.076857134800228,
+    "loss_improvement_pct": -70.05124160460728,
+    "mae_improvement_pct": -31.5569304426918
+  },
+  "v4": {
+    "version": "v4",
+    "round_number": 4,
+    "participating_tenants": [
+      "hospital_a",
+      "hospital_b",
+      "hospital_c",
+      "hospital_d",
+      "hospital_e"
+    ],
+    "timestamp": "2026-02-07T04:08:48.227122",
+    "loss": 1306.9699975275114,
+    "mae": 28.57692417766626,
+    "loss_before": 874.2959418709488,
+    "mae_before": 23.48987031030926,
+    "loss_delta": 432.6740556565626,
+    "mae_delta": 5.087053867357,
+    "loss_improvement_pct": -49.48828365034637,
+    "mae_improvement_pct": -21.656372726435986
+  }
+}

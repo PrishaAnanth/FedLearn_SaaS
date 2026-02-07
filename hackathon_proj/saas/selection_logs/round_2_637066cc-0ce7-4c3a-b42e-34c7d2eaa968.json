@@ -1,0 +1,60 @@
+{
+  "round_id": "637066cc-0ce7-4c3a-b42e-34c7d2eaa968",
+  "round_number": 2,
+  "selection_timestamp": "2026-02-07T01:16:02.382858",
+  "total_tenants": 5,
+  "selected_count": 3,
+  "skipped_count": 2,
+  "selection_logs": [
+    {
+      "tenant_id": "fbf796cc-35a1-454b-8953-58ba076d47a4",
+      "selected": true,
+      "reason": "selected_rotation",
+      "timestamp": "2026-02-07T01:16:02.382858",
+      "metadata": {
+        "reason_detail": "never_participated",
+        "recency": "inf"
+      }
+    },
+    {
+      "tenant_id": "2728f634-36d5-4d57-bde0-9e6d622ddedd",
+      "selected": true,
+      "reason": "selected_rotation",
+      "timestamp": "2026-02-07T01:16:02.382858",
+      "metadata": {
+        "reason_detail": "never_participated",
+        "recency": "inf"
+      }
+    },
+    {
+      "tenant_id": "3c66e982-d8f1-4bd7-bf1a-19da9c0eceec",
+      "selected": true,
+      "reason": "selected_available",
+      "timestamp": "2026-02-07T01:16:02.382858",
+      "metadata": {
+        "participation_count": 1,
+        "recency": 1
+      }
+    },
+    {
+      "tenant_id": "72de7d74-9873-4f9e-9fc3-860cec5b864a",
+      "selected": false,
+      "reason": "skipped_quota",
+      "timestamp": "2026-02-07T01:16:02.382858",
+      "metadata": {
+        "quota_filled": 3,
+        "max_tenants": 3
+      }
+    },
+    {
+      "tenant_id": "b53f954c-a09c-4af2-9093-1dce11c8a263",
+      "selected": false,
+      "reason": "skipped_quota",
+      "timestamp": "2026-02-07T01:16:02.382858",
+      "metadata": {
+        "quota_filled": 3,
+        "max_tenants": 3
+      }
+    }
+  ]
+}

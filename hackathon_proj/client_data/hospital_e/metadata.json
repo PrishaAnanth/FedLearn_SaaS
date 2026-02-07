@@ -1,0 +1,24 @@
+{
+  "client_id": "hospital_e",
+  "timestamp": "2026-02-07T08:20:09.887142",
+  "num_samples": 110,
+  "num_features": 10,
+  "data_hash": "c7385b8a219e4597f1c238f3dd2bf734d2dd9870b03bfabe39dee1a36f92a358",
+  "metadata": {
+    "name": "Memorial Hospital",
+    "type": "healthcare_provider",
+    "region": "region_2"
+  },
+  "statistics": {
+    "num_samples": 110,
+    "num_features": 10,
+    "feature_mean": 0.030506163758003788,
+    "feature_std": 1.1155215545231636,
+    "label_distribution": {
+      "mean": 0.1906296649301072,
+      "std": 0.8544813934137034,
+      "min": -1.7416036101101935,
+      "max": 2.744927488523279
+    }
+  }
+}

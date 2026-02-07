@@ -1,0 +1,24 @@
+{
+  "client_id": "hospital_a",
+  "timestamp": "2026-02-07T08:20:09.879015",
+  "num_samples": 120,
+  "num_features": 10,
+  "data_hash": "bb700e67ad670bda20dc68767152989c0f9414f9ec1af996519cd1ab8dff64ef",
+  "metadata": {
+    "name": "City General Hospital",
+    "type": "healthcare_provider",
+    "region": "region_1"
+  },
+  "statistics": {
+    "num_samples": 120,
+    "num_features": 10,
+    "feature_mean": 0.010029471908615972,
+    "feature_std": 1.0729693125990387,
+    "label_distribution": {
+      "mean": 1.5226413782972543,
+      "std": 1.6366844651152141,
+      "min": -2.114069328691921,
+      "max": 6.054489414165211
+    }
+  }
+}

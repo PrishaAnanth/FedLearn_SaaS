@@ -1,0 +1,24 @@
+{
+  "client_id": "clinic_2",
+  "timestamp": "2026-02-07T08:20:09.887142",
+  "num_samples": 75,
+  "num_features": 10,
+  "data_hash": "6a8b57d67fac750d0dfb97f945a9539246d85ede7efeb6e41bd6cbd7a95eeb02",
+  "metadata": {
+    "name": "Suburban Medical Clinic",
+    "type": "healthcare_provider",
+    "region": "region_1"
+  },
+  "statistics": {
+    "num_samples": 75,
+    "num_features": 10,
+    "feature_mean": 0.16397549047470972,
+    "feature_std": 1.1049812500336527,
+    "label_distribution": {
+      "mean": -0.700838026215076,
+      "std": 2.3022689608393185,
+      "min": -5.571404302513318,
+      "max": 5.005350883360488
+    }
+  }
+}

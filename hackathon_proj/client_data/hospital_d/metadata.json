@@ -1,0 +1,24 @@
+{
+  "client_id": "hospital_d",
+  "timestamp": "2026-02-07T08:20:09.884063",
+  "num_samples": 85,
+  "num_features": 10,
+  "data_hash": "88dc3c68878ea39ddb365651e74e96cc5978ea587a00b91514de13c7af7950b9",
+  "metadata": {
+    "name": "Community Health Center",
+    "type": "healthcare_provider",
+    "region": "region_1"
+  },
+  "statistics": {
+    "num_samples": 85,
+    "num_features": 10,
+    "feature_mean": -0.10510729209875057,
+    "feature_std": 1.1279984383675596,
+    "label_distribution": {
+      "mean": -0.44560650762493736,
+      "std": 1.5022629898452933,
+      "min": -4.202491525942794,
+      "max": 4.92001701871098
+    }
+  }
+}

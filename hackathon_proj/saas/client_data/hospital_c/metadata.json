@@ -1,0 +1,20 @@
+{
+  "client_id": "hospital_c",
+  "timestamp": "2026-02-07T08:18:41.335020",
+  "num_samples": 95,
+  "num_features": 10,
+  "data_hash": "f5c0482c338ad2b410a6325322343466eda29cd0974669e4030d237720f3536b",
+  "metadata": {},
+  "statistics": {
+    "num_samples": 95,
+    "num_features": 10,
+    "feature_mean": 0.029733642713563338,
+    "feature_std": 0.9927307547408248,
+    "label_distribution": {
+      "mean": -0.16660713511583103,
+      "std": 3.5107461146172496,
+      "min": -9.748909818500657,
+      "max": 7.666118280178026
+    }
+  }
+}

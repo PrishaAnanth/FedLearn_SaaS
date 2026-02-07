@@ -1,0 +1,24 @@
+{
+  "client_id": "hospital_b",
+  "timestamp": "2026-02-07T08:20:09.879015",
+  "num_samples": 95,
+  "num_features": 10,
+  "data_hash": "d0831b85b78b06c0184141af4eee23450c129146e308f9b7d437f59104ae5451",
+  "metadata": {
+    "name": "Regional Medical Center",
+    "type": "healthcare_provider",
+    "region": "region_2"
+  },
+  "statistics": {
+    "num_samples": 95,
+    "num_features": 10,
+    "feature_mean": 0.15755170815310662,
+    "feature_std": 1.1151139497471152,
+    "label_distribution": {
+      "mean": -0.13789296227887837,
+      "std": 2.0265589573187746,
+      "min": -4.586958170719876,
+      "max": 5.696466575502215
+    }
+  }
+}

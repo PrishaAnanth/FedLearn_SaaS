@@ -1,0 +1,776 @@
+{
+  "round_metrics": {
+    "1": {
+      "round_number": 1,
+      "loss_before": 0.85,
+      "loss_after": 0.788063296519149,
+      "mae_before": 0.62,
+      "mae_after": 0.5939705293576976,
+      "loss_delta": -0.06193670348085101,
+      "mae_delta": -0.026029470642302432,
+      "loss_improvement_pct": 7.286670997747177,
+      "mae_improvement_pct": 4.198301716500392
+    },
+    "2": {
+      "round_number": 2,
+      "loss_before": 0.788063296519149,
+      "loss_after": 0.7149498273601025,
+      "mae_before": 0.5939705293576976,
+      "mae_after": 0.5584140186436182,
+      "loss_delta": -0.07311346915904648,
+      "mae_delta": -0.03555651071407939,
+      "loss_improvement_pct": 9.277613801072377,
+      "mae_improvement_pct": 5.9862415653061385
+    },
+    "3": {
+      "round_number": 3,
+      "loss_before": 0.7149498273601025,
+      "loss_after": 0.6716736126423782,
+      "mae_before": 0.5584140186436182,
+      "mae_after": 0.515705460779621,
+      "loss_delta": -0.04327621471772425,
+      "mae_delta": -0.04270855786399719,
+      "loss_improvement_pct": 6.053042194235974,
+      "mae_improvement_pct": 7.648188698366819
+    },
+    "4": {
+      "round_number": 4,
+      "loss_before": 0.6716736126423782,
+      "loss_after": 0.6716736126423782,
+      "mae_before": 0.515705460779621,
+      "mae_after": 0.515705460779621,
+      "loss_delta": 0.0,
+      "mae_delta": 0.0,
+      "loss_improvement_pct": 0.0,
+      "mae_improvement_pct": 0.0
+    },
+    "5": {
+      "round_number": 5,
+      "loss_before": 0.6716736126423782,
+      "loss_after": 0.6342413213638569,
+      "mae_before": 0.515705460779621,
+      "mae_after": 0.4605997049466097,
+      "loss_delta": -0.037432291278521324,
+      "mae_delta": -0.055105755833011305,
+      "loss_improvement_pct": 5.57298821540151,
+      "mae_improvement_pct": 10.685509466916413
+    },
+    "6": {
+      "round_number": 6,
+      "loss_before": 0.6342413213638569,
+      "loss_after": 0.5777216605927844,
+      "mae_before": 0.4605997049466097,
+      "mae_after": 0.44057812716658246,
+      "loss_delta": -0.05651966077107251,
+      "mae_delta": -0.020021577780027222,
+      "loss_improvement_pct": 8.911381026000328,
+      "mae_improvement_pct": 4.34684989265202
+    },
+    "7": {
+      "round_number": 7,
+      "loss_before": 0.5777216605927844,
+      "loss_after": 0.5196228206316614,
+      "mae_before": 0.44057812716658246,
+      "mae_after": 0.4030014446873132,
+      "loss_delta": -0.05809883996112297,
+      "mae_delta": -0.03757668247926926,
+      "loss_improvement_pct": 10.056545205784623,
+      "mae_improvement_pct": 8.528948706766265
+    },
+    "8": {
+      "round_number": 8,
+      "loss_before": 0.5196228206316614,
+      "loss_after": 0.48111115517770736,
+      "mae_before": 0.4030014446873132,
+      "mae_after": 0.3636201808269811,
+      "loss_delta": -0.03851166545395407,
+      "mae_delta": -0.03938126386033208,
+      "loss_improvement_pct": 7.4114653792800524,
+      "mae_improvement_pct": 9.771990740849033
+    },
+    "9": {
+      "round_number": 9,
+      "loss_before": 0.48111115517770736,
+      "loss_after": 0.4446078300534339,
+      "mae_before": 0.3636201808269811,
+      "mae_after": 0.31467567431206056,
+      "loss_delta": -0.036503325124273456,
+      "mae_delta": -0.04894450651492055,
+      "loss_improvement_pct": 7.587295520260858,
+      "mae_improvement_pct": 13.460338313348311
+    },
+    "10": {
+      "round_number": 10,
+      "loss_before": 0.4446078300534339,
+      "loss_after": 0.41642152082125433,
+      "mae_before": 0.31467567431206056,
+      "mae_after": 0.27964186899728855,
+      "loss_delta": -0.028186309232179574,
+      "mae_delta": -0.035033805314772015,
+      "loss_improvement_pct": 6.339589032607025,
+      "mae_improvement_pct": 11.13330586845088
+    },
+    "15": {
+      "round_number": 15,
+      "loss_before": 1.0820455437589191,
+      "loss_after": 327.779007053402,
+      "mae_before": 0.8429347555830766,
+      "mae_after": 14.420086292703129,
+      "loss_delta": 326.6969615096431,
+      "mae_delta": 13.577151537120052,
+      "loss_improvement_pct": -30192.533335956465,
+      "mae_improvement_pct": -1610.700169520052
+    },
+    "16": {
+      "round_number": 16,
+      "loss_before": 1.0762793557047412,
+      "loss_after": 337.53219984695363,
+      "mae_before": 0.8433196389935165,
+      "mae_after": 14.713841275615893,
+      "loss_delta": 336.4559204912489,
+      "mae_delta": 13.870521636622376,
+      "loss_improvement_pct": -31261.021472528348,
+      "mae_improvement_pct": -1644.7525938298484
+    },
+    "17": {
+      "round_number": 17,
+      "loss_before": 331.3848298613682,
+      "loss_after": 1013.0984569817913,
+      "mae_before": 14.730643539027922,
+      "mae_after": 25.442015656405353,
+      "loss_delta": 681.7136271204231,
+      "mae_delta": 10.711372117377431,
+      "loss_improvement_pct": -205.71660670333392,
+      "mae_improvement_pct": -72.71489591746835
+    },
+    "18": {
+      "round_number": 18,
+      "loss_before": 1009.7459934496064,
+      "loss_after": 1476.8744771194354,
+      "mae_before": 25.1647284454002,
+      "mae_after": 30.413213244157987,
+      "loss_delta": 467.12848366982894,
+      "mae_delta": 5.2484847987577865,
+      "loss_improvement_pct": -46.26197941860336,
+      "mae_improvement_pct": -20.856512758106653
+    },
+    "19": {
+      "round_number": 19,
+      "loss_before": 1.0820455437589191,
+      "loss_after": 1.134234631660396,
+      "mae_before": 0.8429347555830766,
+      "mae_after": 0.854664917463528,
+      "loss_delta": 0.052189087901476805,
+      "mae_delta": 0.011730161880451395,
+      "loss_improvement_pct": -4.823187730174192,
+      "mae_improvement_pct": -1.39158598014355
+    },
+    "20": {
+      "round_number": 20,
+      "loss_before": 1.1731313877088192,
+      "loss_after": 1.1968646398391305,
+      "mae_before": 0.8649782052574849,
+      "mae_after": 0.8733786742849512,
+      "loss_delta": 0.0237332521303113,
+      "mae_delta": 0.008400469027466273,
+      "loss_improvement_pct": -2.023068547902674,
+      "mae_improvement_pct": -0.9711769587264502
+    },
+    "21": {
+      "round_number": 21,
+      "loss_before": 1.1704551886254286,
+      "loss_after": 1.229390552094106,
+      "mae_before": 0.8707229325830608,
+      "mae_after": 0.8906351576559645,
+      "loss_delta": 0.05893536346867734,
+      "mae_delta": 0.01991222507290369,
+      "loss_improvement_pct": -5.035251587708408,
+      "mae_improvement_pct": -2.2868612193126316
+    },
+    "22": {
+      "round_number": 22,
+      "loss_before": 16.085373029207688,
+      "loss_after": 15.734496200949547,
+      "mae_before": 3.124392985962423,
+      "mae_after": 3.0981160551098066,
+      "loss_delta": -0.3508768282581407,
+      "mae_delta": -0.02627693085261651,
+      "loss_improvement_pct": 2.181340946343125,
+      "mae_improvement_pct": 0.8410251517871172
+    },
+    "23": {
+      "round_number": 23,
+      "loss_before": 16.02007606832395,
+      "loss_after": 16.186223364008093,
+      "mae_before": 3.132675017910575,
+      "mae_after": 3.1467844330567476,
+      "loss_delta": 0.16614729568414432,
+      "mae_delta": 0.014109415146172477,
+      "loss_improvement_pct": -1.0371192681953787,
+      "mae_improvement_pct": -0.4503951117017923
+    },
+    "24": {
+      "round_number": 24,
+      "loss_before": 13.27945170703675,
+      "loss_after": 13.709899297244423,
+      "mae_before": 2.856984219810332,
+      "mae_after": 2.912372042329364,
+      "loss_delta": 0.4304475902076721,
+      "mae_delta": 0.05538782251903207,
+      "loss_improvement_pct": -3.241456045806311,
+      "mae_improvement_pct": -1.938681429703841
+    },
+    "25": {
+      "round_number": 25,
+      "loss_before": 16.085373029207688,
+      "loss_after": 15.744151988810483,
+      "mae_before": 3.124392985962422,
+      "mae_after": 3.101261916387649,
+      "loss_delta": -0.3412210403972047,
+      "mae_delta": -0.02313106957477329,
+      "loss_improvement_pct": 2.1213125724695248,
+      "mae_improvement_pct": 0.7403380329778877
+    },
+    "26": {
+      "round_number": 26,
+      "loss_before": 13.045002316267945,
+      "loss_after": 13.236136875386563,
+      "mae_before": 2.828055436374542,
+      "mae_after": 2.8542086962719577,
+      "loss_delta": 0.19113455911861799,
+      "mae_delta": 0.026153259897415904,
+      "loss_improvement_pct": -1.4651937537815618,
+      "mae_improvement_pct": -0.924778897932191
+    },
+    "27": {
+      "round_number": 27,
+      "loss_before": 13.236136875386565,
+      "loss_after": 13.669015594746524,
+      "mae_before": 2.8542086962719577,
+      "mae_after": 2.9097798347636235,
+      "loss_delta": 0.4328787193599588,
+      "mae_delta": 0.05557113849166573,
+      "loss_improvement_pct": -3.270430968154494,
+      "mae_improvement_pct": -1.946989320166052
+    }
+  },
+  "round_contributions": {
+    "1": {
+      "round_number": 1,
+      "contributing_tenants": [
+        "hospital_h",
+        "hospital_d",
+        "hospital_b",
+        "hospital_a",
+        "hospital_g"
+      ],
+      "tenant_count": 5,
+      "round_timestamp": "2026-02-07T01:43:31.356005",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 1,
+        "loss_before": 0.85,
+        "loss_after": 0.788063296519149,
+        "mae_before": 0.62,
+        "mae_after": 0.5939705293576976,
+        "loss_delta": -0.06193670348085101,
+        "mae_delta": -0.026029470642302432,
+        "loss_improvement_pct": 7.286670997747177,
+        "mae_improvement_pct": 4.198301716500392
+      }
+    },
+    "2": {
+      "round_number": 2,
+      "contributing_tenants": [
+        "hospital_g",
+        "hospital_a",
+        "hospital_h"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T01:43:31.356005",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 2,
+        "loss_before": 0.788063296519149,
+        "loss_after": 0.7149498273601025,
+        "mae_before": 0.5939705293576976,
+        "mae_after": 0.5584140186436182,
+        "loss_delta": -0.07311346915904648,
+        "mae_delta": -0.03555651071407939,
+        "loss_improvement_pct": 9.277613801072377,
+        "mae_improvement_pct": 5.9862415653061385
+      }
+    },
+    "3": {
+      "round_number": 3,
+      "contributing_tenants": [
+        "hospital_d",
+        "hospital_e",
+        "hospital_h"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T01:43:31.362736",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 3,
+        "loss_before": 0.7149498273601025,
+        "loss_after": 0.6716736126423782,
+        "mae_before": 0.5584140186436182,
+        "mae_after": 0.515705460779621,
+        "loss_delta": -0.04327621471772425,
+        "mae_delta": -0.04270855786399719,
+        "loss_improvement_pct": 6.053042194235974,
+        "mae_improvement_pct": 7.648188698366819
+      }
+    },
+    "4": {
+      "round_number": 4,
+      "contributing_tenants": [
+        "hospital_h",
+        "hospital_b",
+        "hospital_g",
+        "clinic_2"
+      ],
+      "tenant_count": 4,
+      "round_timestamp": "2026-02-07T01:43:31.364569",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 4,
+        "loss_before": 0.6716736126423782,
+        "loss_after": 0.6716736126423782,
+        "mae_before": 0.515705460779621,
+        "mae_after": 0.515705460779621,
+        "loss_delta": 0.0,
+        "mae_delta": 0.0,
+        "loss_improvement_pct": 0.0,
+        "mae_improvement_pct": 0.0
+      }
+    },
+    "5": {
+      "round_number": 5,
+      "contributing_tenants": [
+        "clinic_1",
+        "hospital_h"
+      ],
+      "tenant_count": 2,
+      "round_timestamp": "2026-02-07T01:43:31.364569",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 5,
+        "loss_before": 0.6716736126423782,
+        "loss_after": 0.6342413213638569,
+        "mae_before": 0.515705460779621,
+        "mae_after": 0.4605997049466097,
+        "loss_delta": -0.037432291278521324,
+        "mae_delta": -0.055105755833011305,
+        "loss_improvement_pct": 5.57298821540151,
+        "mae_improvement_pct": 10.685509466916413
+      }
+    },
+    "6": {
+      "round_number": 6,
+      "contributing_tenants": [
+        "hospital_h",
+        "hospital_b",
+        "clinic_1",
+        "hospital_c",
+        "clinic_2"
+      ],
+      "tenant_count": 5,
+      "round_timestamp": "2026-02-07T01:43:31.364569",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 6,
+        "loss_before": 0.6342413213638569,
+        "loss_after": 0.5777216605927844,
+        "mae_before": 0.4605997049466097,
+        "mae_after": 0.44057812716658246,
+        "loss_delta": -0.05651966077107251,
+        "mae_delta": -0.020021577780027222,
+        "loss_improvement_pct": 8.911381026000328,
+        "mae_improvement_pct": 4.34684989265202
+      }
+    },
+    "7": {
+      "round_number": 7,
+      "contributing_tenants": [
+        "hospital_a",
+        "hospital_d",
+        "clinic_1",
+        "hospital_e"
+      ],
+      "tenant_count": 4,
+      "round_timestamp": "2026-02-07T01:43:31.371749",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 7,
+        "loss_before": 0.5777216605927844,
+        "loss_after": 0.5196228206316614,
+        "mae_before": 0.44057812716658246,
+        "mae_after": 0.4030014446873132,
+        "loss_delta": -0.05809883996112297,
+        "mae_delta": -0.03757668247926926,
+        "loss_improvement_pct": 10.056545205784623,
+        "mae_improvement_pct": 8.528948706766265
+      }
+    },
+    "8": {
+      "round_number": 8,
+      "contributing_tenants": [
+        "hospital_a",
+        "hospital_b",
+        "clinic_2",
+        "hospital_c",
+        "hospital_h"
+      ],
+      "tenant_count": 5,
+      "round_timestamp": "2026-02-07T01:43:31.373575",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 8,
+        "loss_before": 0.5196228206316614,
+        "loss_after": 0.48111115517770736,
+        "mae_before": 0.4030014446873132,
+        "mae_after": 0.3636201808269811,
+        "loss_delta": -0.03851166545395407,
+        "mae_delta": -0.03938126386033208,
+        "loss_improvement_pct": 7.4114653792800524,
+        "mae_improvement_pct": 9.771990740849033
+      }
+    },
+    "9": {
+      "round_number": 9,
+      "contributing_tenants": [
+        "clinic_1",
+        "hospital_g",
+        "hospital_a",
+        "hospital_h",
+        "clinic_2"
+      ],
+      "tenant_count": 5,
+      "round_timestamp": "2026-02-07T01:43:31.373575",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 9,
+        "loss_before": 0.48111115517770736,
+        "loss_after": 0.4446078300534339,
+        "mae_before": 0.3636201808269811,
+        "mae_after": 0.31467567431206056,
+        "loss_delta": -0.036503325124273456,
+        "mae_delta": -0.04894450651492055,
+        "loss_improvement_pct": 7.587295520260858,
+        "mae_improvement_pct": 13.460338313348311
+      }
+    },
+    "10": {
+      "round_number": 10,
+      "contributing_tenants": [
+        "hospital_e",
+        "hospital_d",
+        "clinic_2",
+        "hospital_a",
+        "hospital_f"
+      ],
+      "tenant_count": 5,
+      "round_timestamp": "2026-02-07T01:43:31.380999",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 10,
+        "loss_before": 0.4446078300534339,
+        "loss_after": 0.41642152082125433,
+        "mae_before": 0.31467567431206056,
+        "mae_after": 0.27964186899728855,
+        "loss_delta": -0.028186309232179574,
+        "mae_delta": -0.035033805314772015,
+        "loss_improvement_pct": 6.339589032607025,
+        "mae_improvement_pct": 11.13330586845088
+      }
+    },
+    "15": {
+      "round_number": 15,
+      "contributing_tenants": [
+        "hospital_d",
+        "hospital_b",
+        "hospital_a"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:07:02.183241",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 15,
+        "loss_before": 1.0820455437589191,
+        "loss_after": 327.779007053402,
+        "mae_before": 0.8429347555830766,
+        "mae_after": 14.420086292703129,
+        "loss_delta": 326.6969615096431,
+        "mae_delta": 13.577151537120052,
+        "loss_improvement_pct": -30192.533335956465,
+        "mae_improvement_pct": -1610.700169520052
+      }
+    },
+    "16": {
+      "round_number": 16,
+      "contributing_tenants": [
+        "hospital_c",
+        "hospital_a",
+        "hospital_d"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:08:25.477511",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 16,
+        "loss_before": 1.0762793557047412,
+        "loss_after": 337.53219984695363,
+        "mae_before": 0.8433196389935165,
+        "mae_after": 14.713841275615893,
+        "loss_delta": 336.4559204912489,
+        "mae_delta": 13.870521636622376,
+        "loss_improvement_pct": -31261.021472528348,
+        "mae_improvement_pct": -1644.7525938298484
+      }
+    },
+    "17": {
+      "round_number": 17,
+      "contributing_tenants": [
+        "hospital_c",
+        "hospital_a",
+        "hospital_b"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:08:25.482478",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 17,
+        "loss_before": 331.3848298613682,
+        "loss_after": 1013.0984569817913,
+        "mae_before": 14.730643539027922,
+        "mae_after": 25.442015656405353,
+        "loss_delta": 681.7136271204231,
+        "mae_delta": 10.711372117377431,
+        "loss_improvement_pct": -205.71660670333392,
+        "mae_improvement_pct": -72.71489591746835
+      }
+    },
+    "18": {
+      "round_number": 18,
+      "contributing_tenants": [
+        "hospital_a",
+        "hospital_d",
+        "hospital_c"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:08:25.490516",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 18,
+        "loss_before": 1009.7459934496064,
+        "loss_after": 1476.8744771194354,
+        "mae_before": 25.1647284454002,
+        "mae_after": 30.413213244157987,
+        "loss_delta": 467.12848366982894,
+        "mae_delta": 5.2484847987577865,
+        "loss_improvement_pct": -46.26197941860336,
+        "mae_improvement_pct": -20.856512758106653
+      }
+    },
+    "19": {
+      "round_number": 19,
+      "contributing_tenants": [
+        "hospital_a",
+        "hospital_d",
+        "hospital_b"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:15:17.002625",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 19,
+        "loss_before": 1.0820455437589191,
+        "loss_after": 1.134234631660396,
+        "mae_before": 0.8429347555830766,
+        "mae_after": 0.854664917463528,
+        "loss_delta": 0.052189087901476805,
+        "mae_delta": 0.011730161880451395,
+        "loss_improvement_pct": -4.823187730174192,
+        "mae_improvement_pct": -1.39158598014355
+      }
+    },
+    "20": {
+      "round_number": 20,
+      "contributing_tenants": [
+        "hospital_b",
+        "hospital_c",
+        "hospital_d"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:15:17.006935",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 20,
+        "loss_before": 1.1731313877088192,
+        "loss_after": 1.1968646398391305,
+        "mae_before": 0.8649782052574849,
+        "mae_after": 0.8733786742849512,
+        "loss_delta": 0.0237332521303113,
+        "mae_delta": 0.008400469027466273,
+        "loss_improvement_pct": -2.023068547902674,
+        "mae_improvement_pct": -0.9711769587264502
+      }
+    },
+    "21": {
+      "round_number": 21,
+      "contributing_tenants": [
+        "hospital_d",
+        "hospital_a",
+        "hospital_b"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:15:17.019995",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 21,
+        "loss_before": 1.1704551886254286,
+        "loss_after": 1.229390552094106,
+        "mae_before": 0.8707229325830608,
+        "mae_after": 0.8906351576559645,
+        "loss_delta": 0.05893536346867734,
+        "mae_delta": 0.01991222507290369,
+        "loss_improvement_pct": -5.035251587708408,
+        "mae_improvement_pct": -2.2868612193126316
+      }
+    },
+    "22": {
+      "round_number": 22,
+      "contributing_tenants": [
+        "hospital_d",
+        "hospital_a",
+        "hospital_b"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:16:16.224746",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 22,
+        "loss_before": 16.085373029207688,
+        "loss_after": 15.734496200949547,
+        "mae_before": 3.124392985962423,
+        "mae_after": 3.0981160551098066,
+        "loss_delta": -0.3508768282581407,
+        "mae_delta": -0.02627693085261651,
+        "loss_improvement_pct": 2.181340946343125,
+        "mae_improvement_pct": 0.8410251517871172
+      }
+    },
+    "23": {
+      "round_number": 23,
+      "contributing_tenants": [
+        "hospital_b",
+        "hospital_c",
+        "hospital_a"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:16:16.226842",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 23,
+        "loss_before": 16.02007606832395,
+        "loss_after": 16.186223364008093,
+        "mae_before": 3.132675017910575,
+        "mae_after": 3.1467844330567476,
+        "loss_delta": 0.16614729568414432,
+        "mae_delta": 0.014109415146172477,
+        "loss_improvement_pct": -1.0371192681953787,
+        "mae_improvement_pct": -0.4503951117017923
+      }
+    },
+    "24": {
+      "round_number": 24,
+      "contributing_tenants": [
+        "hospital_c",
+        "hospital_b",
+        "hospital_d"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:16:16.236127",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 24,
+        "loss_before": 13.27945170703675,
+        "loss_after": 13.709899297244423,
+        "mae_before": 2.856984219810332,
+        "mae_after": 2.912372042329364,
+        "loss_delta": 0.4304475902076721,
+        "mae_delta": 0.05538782251903207,
+        "loss_improvement_pct": -3.241456045806311,
+        "mae_improvement_pct": -1.938681429703841
+      }
+    },
+    "25": {
+      "round_number": 25,
+      "contributing_tenants": [
+        "hospital_a",
+        "hospital_b",
+        "hospital_d"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:18:41.347808",
+      "improvement_achieved": true,
+      "metrics": {
+        "round_number": 25,
+        "loss_before": 16.085373029207688,
+        "loss_after": 15.744151988810483,
+        "mae_before": 3.124392985962422,
+        "mae_after": 3.101261916387649,
+        "loss_delta": -0.3412210403972047,
+        "mae_delta": -0.02313106957477329,
+        "loss_improvement_pct": 2.1213125724695248,
+        "mae_improvement_pct": 0.7403380329778877
+      }
+    },
+    "26": {
+      "round_number": 26,
+      "contributing_tenants": [
+        "hospital_d",
+        "hospital_c",
+        "hospital_b"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:18:41.355916",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 26,
+        "loss_before": 13.045002316267945,
+        "loss_after": 13.236136875386563,
+        "mae_before": 2.828055436374542,
+        "mae_after": 2.8542086962719577,
+        "loss_delta": 0.19113455911861799,
+        "mae_delta": 0.026153259897415904,
+        "loss_improvement_pct": -1.4651937537815618,
+        "mae_improvement_pct": -0.924778897932191
+      }
+    },
+    "27": {
+      "round_number": 27,
+      "contributing_tenants": [
+        "hospital_b",
+        "hospital_c",
+        "hospital_d"
+      ],
+      "tenant_count": 3,
+      "round_timestamp": "2026-02-07T08:18:41.355916",
+      "improvement_achieved": false,
+      "metrics": {
+        "round_number": 27,
+        "loss_before": 13.236136875386565,
+        "loss_after": 13.669015594746524,
+        "mae_before": 2.8542086962719577,
+        "mae_after": 2.9097798347636235,
+        "loss_delta": 0.4328787193599588,
+        "mae_delta": 0.05557113849166573,
+        "loss_improvement_pct": -3.270430968154494,
+        "mae_improvement_pct": -1.946989320166052
+      }
+    }
+  }
+}

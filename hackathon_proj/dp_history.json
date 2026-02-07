@@ -1,0 +1,18 @@
+{
+  "budget": {
+    "epsilon": 1.0,
+    "delta": 1e-05,
+    "consumed": 0.4,
+    "rounds": 4
+  },
+  "config": {
+    "epsilon_per_round": 0.1,
+    "clipping_norm": 1.0,
+    "noise_multiplier": 1.1
+  },
+  "history": [
+    {
+      "timestamp": "2026-02-07T02:52:14.991848",
+      "original_norm": 31.08805793125712,
+      "clipping_norm": 1.0,
+      "clipped": 
